@@ -11,6 +11,7 @@ github_username:  designinformaticslab
 include:
   - "_images"
   - "_pages"
+  - "_teaching"
   
 exclude: []
 kramdown:
