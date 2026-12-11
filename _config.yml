@@ -10,6 +10,7 @@ github_username:  designinformaticslab
 
 include:
   - "_images"
+  - "_pages"
   
 exclude: []
 kramdown:
